@@ -1,67 +1,82 @@
 # Simple GO Lang REST API
 
-> Simple RESTful API to create, read, update and delete books. No database implementation yet
+> Simple RESTful API to create, read, update and delete books. No database implementation yet.
 
 ## Quick Start
 
+* Install mux router
 
-``` bash
-# Install mux router
-go get -u github.com/gorilla/mux
+```bash
+$ go get -u github.com/gorilla/mux
 ```
 
-``` bash
-go build
-./go_restapi
+* Build binray file (**go_restapi.exe**)
+
+```bash
+$ go build
+```
+
+* Execute your server
+
+```bash
+$ ./go_restapi
 ```
 
 ## Endpoints
 
 ### Get All Books
-``` bash
-GET api/books
+
+```bash
+$ GET api/books
 ```
+
 ### Get Single Book
-``` bash
-GET api/books/{id}
+
+```bash
+$ GET api/books/{id}
 ```
 
 ### Delete Book
-``` bash
-DELETE api/books/{id}
+
+```bash
+$ DELETE api/books/{id}
 ```
 
 ### Create Book
-``` bash
-POST api/books
 
-# Request sample
-# {
-#   "isbn":"4545454",
-#   "title":"Book Three",
-#   "author":{"firstname":"Harry",  "lastname":"White"}
-# }
+```bash
+$ POST api/books
+```
+
+* Request sample
+
+```json
+{
+  "isbn": "4545454",
+  "title": "Book Three",
+  "author": { "firstname": "Harry", "lastname": "White" }
+}
 ```
 
 ### Update Book
-``` bash
-PUT api/books/{id}
 
-# Request sample
-# {
-#   "isbn":"4545454",
-#   "title":"Updated Title",
-#   "author":{"firstname":"Harry",  "lastname":"White"}
-# }
-
+```bash
+$ PUT api/books/{id}
 ```
 
+* Request sample
 
+```json
+{
+  "isbn": "4545454",
+  "title": "Updated Title",
+  "author": { "firstname": "Harry", "lastname": "White" }
+}
 ```
 
 ## App Info
 
-### Author
+### Author:
 
 Brad Traversy
 [Traversy Media](http://www.traversymedia.com)
@@ -72,4 +87,4 @@ Brad Traversy
 
 ### License
 
-This project is licensed under the MIT License
+This project is licensed under the MIT License.
